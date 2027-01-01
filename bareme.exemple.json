@@ -1,0 +1,7 @@
+[
+  {"mode": "aerien", "destination": "Ville A", "type": "tranche", "min": 0, "max": 5, "prix": 60, "devise": "EUR"},
+  {"mode": "aerien", "destination": "Ville A", "type": "par_kg", "min": 5, "prix": 10, "devise": "EUR"},
+  {"mode": "aerien", "destination": "Ville A", "type": "par_kg", "min": 100, "prix": 9, "devise": "EUR"},
+  {"mode": "maritime_lcl", "destination": "Ville A", "type": "par_m3", "minimum": 1, "prix": 200, "devise": "EUR"},
+  {"mode": "maritime_fcl", "destination": "Ville A", "type": "conteneur", "conteneur": "20", "prix": 3000, "devise": "EUR"}
+]

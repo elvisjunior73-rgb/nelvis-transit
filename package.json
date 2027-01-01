@@ -1,0 +1,22 @@
+{
+  "name": "nelvis-transit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Freight forwarder calculations for Claude and other MCP clients",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "nelvis-transit": "server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
